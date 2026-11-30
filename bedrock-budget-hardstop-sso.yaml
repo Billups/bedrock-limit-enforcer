@@ -152,7 +152,7 @@ Parameters:
 
   ExemptUsernames:
     Type: String
-    Default: "audrai_ai_agent"
+    Default: "audrai_ai_agent,audrai_ai_agent_staging,audrai_ai_agent_qa,audrai_ai_agent_prod,audrai_ai_agent_local"
     Description: >
       Comma-separated list of usernames/session-names that are NEVER
       blocked, no matter how much they spend - for service accounts, bots,
